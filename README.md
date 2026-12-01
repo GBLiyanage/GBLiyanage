@@ -1,102 +1,30 @@
-<div align="center">
-
-<img src="./assets/banner.svg" alt="Gihan Banuka — QA Automation Engineer, Manual QA Engineer, and Full-Stack Software Engineer" width="100%" />
-
-<br /><br />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gihan_Banuka-0A66C2?style=flat-square)](https://www.linkedin.com/in/gihan-banuka-2a777a303/)
-[![GitHub](https://img.shields.io/badge/GitHub-GBLiyanage-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/GBLiyanage)
-[![Certification](https://img.shields.io/badge/Applitools-Playwright_Certified-0D9488?style=flat-square)](https://www.linkedin.com/in/gihan-banuka-2a777a303/)
-[![Education](https://img.shields.io/badge/SLIIT-BSc_%28Hons%29_IT_2026-1E293B?style=flat-square)](https://github.com/GBLiyanage)
-
 <p align="center">
-  <strong>Quality-first engineer bridging resilient test automation with full-stack product delivery.</strong><br />
-  12 months of production QA automation experience in AIoT AgriTech systems, paired with hands-on delivery across modern web apps, REST APIs, and applied ML backends.
+  <img height="150" src="https://media.giphy.com/media/XElmx7A6NwxEaS6TaN/giphy.gif" alt="Header animation" />
 </p>
 
-</div>
+<h1 align="center">GIHAN BANUKA</h1>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/gihan-banuka-2a777a303/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
+  </a>
+  <a href="mailto:gihanbanuka2002@gmail.com">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" />
+  </a>
+  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo" />
+</p>
 
-### Profile Snapshot
+### 👨‍💻 About Me
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>Industry Experience</strong><br />
-      <sub><strong>SenzMate AIoT Solutions</strong> · 12 Months</sub><br /><br />
-      6-month QA Automation Intern + 6-month QA Trainee building Selenium, Java, TestNG, Postman &amp; Jenkins suites for live AgriTech modules.
-    </td>
-    <td width="33%" valign="top">
-      <strong>Certification &amp; Education</strong><br />
-      <sub><strong>SLIIT</strong> · BSc (Hons) IT (2026)</sub><br /><br />
-      Certified in <strong>Playwright Test Automation (Applitools)</strong>, combining formal software engineering foundations with modern E2E, API &amp; performance QA.
-    </td>
-    <td width="33%" valign="top">
-      <strong>Target Roles</strong><br />
-      <sub><strong>Available for Full-Time / Contract</strong></sub><br /><br />
-      Open to <strong>QA Automation Engineer</strong>, <strong>Manual QA Engineer</strong>, and <strong>Full-Stack Software Engineer</strong> opportunities.
-    </td>
-  </tr>
-</table>
+<p align="left">
+  🎓 BSc (Hons) in Information Technology - Sri Lanka Institute of Information Technology (SLIIT)<br>
+  💼 12 months in QA Automation & Manual Testing at <strong>SenzMate AIoT Solutions</strong><br>
+  🏅 Playwright Test Automation Certificate — <strong>Applitools</strong><br>
+  🛠️ End-to-End UI Automation, REST API & Performance Testing, CI/CD Test Integration, and Full-Stack Web Development<br>
+  🤝 <strong>Collaborating On:</strong> Scalable SaaS web applications and AI-assisted screening tools
+</p>
 
----
-
-### QA & Engineering Impact
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Test Automation Architecture &amp; CI/CD</strong>
-      <ul>
-        <li><strong>UI &amp; Regression Suites:</strong> Architected maintainable automated tests with <strong>Selenium WebDriver, Java, TestNG, Playwright, and Appium</strong> using modular Page Object patterns.</li>
-        <li><strong>API &amp; Performance Validation:</strong> Built contract, regression, and load-testing coverage using <strong>Postman</strong> and <strong>JMeter</strong> across backend services.</li>
-        <li><strong>Continuous Quality Gates:</strong> Wired automated test suites into <strong>Jenkins</strong> and <strong>GitHub</strong> pipelines to validate AgriTech crop management, irrigation scheduling, and farm automation releases.</li>
-        <li><strong>Manual QA Rigor:</strong> Paired automation with structured test planning, exploratory testing, edge-case coverage, and actionable defect triage.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Full-Stack &amp; Applied AI Delivery</strong>
-      <ul>
-        <li><strong>End-to-End Web Engineering:</strong> Building type-safe frontends and scalable APIs with <strong>TypeScript, React, Vite, Node.js, Java, and FastAPI (Python)</strong>.</li>
-        <li><strong>Data &amp; Infrastructure:</strong> Production workflows across <strong>PostgreSQL, Prisma, Redis, Docker, Railway, and Cloudflare R2</strong>.</li>
-        <li><strong>Applied ML Systems:</strong> Engineered containerized Python audio-processing and ML inference backends for Sinhala speech-screening assessments.</li>
-        <li><strong>Testability by Design:</strong> Bringing a QA mindset directly into system architecture—clean API contracts, validation layers, and predictable deployments.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-### Featured Public Repositories
-
-| Project | Highlights & Engineering / QA Scope | Tech Stack |
-| :--- | :--- | :--- |
-| **[Gihan_ADHD_Backend](https://github.com/GBLiyanage/Gihan_ADHD_Backend)**<br /><sub>`Applied AI` · `FastAPI Backend`</sub> | Backend API (`ADHD Care Portal API`) powering a **Sinhala speech-screening system**. Modular `api`, `services`, `core`, and `ml` architecture featuring JWT auth, Pydantic v2 validation, acoustic feature extraction (`librosa`, Praat/Parselmouth, FFmpeg), scikit-learn inference, Docker packaging, and Railway deployment config. | `Python` `FastAPI` `Pydantic` `PyJWT` `librosa` `scikit-learn` `Docker` `Railway` |
-| **[speechBase](https://github.com/GBLiyanage/speechBase)**<br /><sub>`Web App` · `Speech Assessment`</sub> | Interactive **Sinhala reading & speech assessment** client for children aged 6–9, featuring participant intake validation, age-stratified Sinhala stories, controlled 2-minute timed sessions, and GitHub Actions automation. | `JavaScript` `HTML5` `CSS3` `GitHub Actions` |
-| **[Land_Sale](https://github.com/GBLiyanage/Land_Sale)**<br /><sub>`Full-Stack` · `Real Estate`</sub> | Decoupled **real-estate & land-listing platform** (`client` + `server`) with responsive property discovery, animated React 19 UI, Express 5 REST APIs, and Firebase / Firebase Admin SDK integration. | `React 19` `Vite` `Tailwind CSS` `Node.js` `Express 5` `Firebase` |
-| **[TaskHub](https://github.com/GBLiyanage/TaskHub)**<br /><sub>`Mobile` · `Android`</sub> | Native **Android task management app** built with ViewBinding and Material Design, pre-configured with JUnit and Espresso test instrumentation for automated UI and unit verification. | `Kotlin` `Android SDK` `Material UI` `JUnit` `Espresso` |
-| **[Travel-management-system-master](https://github.com/GBLiyanage/Travel-management-system-master)**<br /><sub>`Full-Stack` · `Web Portal`</sub> | **Travel booking & management portal** implementing traveler accounts, accommodation and attraction availability lookups, cart management, and relational SQL payment CRUD workflows. | `PHP` `MySQL` `JavaScript` `HTML5` `CSS3` |
-
-### Selected Commercial & Production Work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>RASATA — <code>rms-saas-platform</code></strong> <sub>(Private · <a href="https://github.com/OWNIT-pvt">OWNIT-pvt</a>)</sub><br /><br />
-      Multi-tenant restaurant reservation &amp; SaaS management platform engineered across <code>TypeScript</code>, <code>React</code>, <code>Vite</code>, <code>Node.js</code>, <code>PostgreSQL</code>, <code>Prisma</code>, <code>Redis</code>, <code>Docker</code>, <code>Railway</code>, and <code>Cloudflare R2</code>, backed by structured API and E2E quality verification.
-    </td>
-    <td width="50%" valign="top">
-      <strong>AgriTech AIoT Test Suites</strong> <sub>(Enterprise · SenzMate AIoT Solutions)</sub><br /><br />
-      Production QA automation and regression suites built with <code>Selenium WebDriver</code>, <code>Java</code>, <code>TestNG</code>, <code>Postman</code>, and <code>Jenkins</code> validating mission-critical crop management, irrigation scheduling, and farm automation modules.
-    </td>
-  </tr>
-</table>
-
----
-
-### Core Technical Stack
+### 🛠 Core Technical Stack
 
 | Domain | Technologies & Tools |
 | :--- | :--- |
@@ -107,15 +35,10 @@
 
 ---
 
-<div align="center">
+### 🔥 My Stats
 
-### Let's Connect
-
-Open to **QA Automation Engineer**, **Manual QA Engineer**, and **Full-Stack Software Engineer** roles, as well as technical collaborations.
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gihan-banuka-2a777a303/)
-[![GitHub](https://img.shields.io/badge/Explore_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GBLiyanage)
-
-<sub>Quality Engineering · Test Automation · Full-Stack Delivery</sub>
-
-</div>
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=GBLiyanage&theme=tokyonight" alt="GitHub Streak" />
+  </a>
+</p>
