@@ -5,6 +5,9 @@
 <h1 align="center">GIHAN BANUKA</h1>
 
 <p align="center">
+  <a href="https://gihan-portfolio.vercel.app" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=vercel&label=&color=10B981&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="portfolio logo" />
+  </a>
   <a href="https://www.linkedin.com/in/gihan-banuka-2a777a303/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
   </a>
@@ -21,7 +24,8 @@
   💼 12 months in QA Automation & Manual Testing at <strong>SenzMate AIoT Solutions</strong><br>
   🏅 Playwright Test Automation Certificate — <strong>Applitools</strong><br>
   🛠️ End-to-End UI Automation, REST API & Performance Testing, CI/CD Test Integration, and Full-Stack Web Development<br>
-  🤝 <strong>Collaborating On:</strong> Scalable SaaS web applications and AI-assisted screening tools
+  🤝 <strong>Collaborating On:</strong> Scalable SaaS web applications and AI-assisted screening tools<br>
+  🌐 <strong>Portfolio:</strong> <a href="https://gihan-portfolio.vercel.app" target="_blank">gihan-portfolio.vercel.app</a>
 </p>
 
 ### 🛠 Core Technical Stack
@@ -42,3 +46,11 @@
     <img src="https://streak-stats.demolab.com?user=GBLiyanage&theme=tokyonight" alt="GitHub Streak" />
   </a>
 </p>
+
+###
+
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=108&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
+</div>
+
+###
