@@ -5,7 +5,7 @@
 <h1 align="center">GIHAN BANUKA</h1>
 
 <p align="center">
-  <a href="https://gihan-portfolio.vercel.app" target="_blank">
+  <a href="https://gihan-portfolio-bay.vercel.app/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Portfolio&logo=vercel&label=&color=10B981&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="portfolio logo" />
   </a>
   <a href="https://www.linkedin.com/in/gihan-banuka-2a777a303/" target="_blank">
@@ -25,7 +25,7 @@
   🏅 Playwright Test Automation Certificate — <strong>Applitools</strong><br>
   🛠️ End-to-End UI Automation, REST API & Performance Testing, CI/CD Test Integration, and Full-Stack Web Development<br>
   🤝 <strong>Collaborating On:</strong> Scalable SaaS web applications and AI-assisted screening tools<br>
-  🌐 <strong>Portfolio:</strong> <a href="https://gihan-portfolio.vercel.app" target="_blank">gihan-portfolio.vercel.app</a>
+  🌐 <strong>Portfolio:</strong> <a href="https://gihan-portfolio-bay.vercel.app/" target="_blank">gihan-portfolio.vercel.app</a>
 </p>
 
 ### 🛠 Core Technical Stack
